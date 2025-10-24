@@ -1,0 +1,40 @@
+ /*...existing code... */
+ /* archivo CSS puro sin etiquetas <style>) */
+        body {
+            background: #cab6b6;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+        }
+        .cv-box {
+            background: #f1eaea;
+            max-width: 500px;
+            margin: 40px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px #0d538d;
+            padding: 28px 24px;
+        }
+        h1 {
+            color: #091477;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+        h2 {
+            color: #2533ac;
+            font-size: 1.1em;
+            margin-top: 22px;
+            margin-bottom: 8px;
+            border-left: 4px solid #2e86c1;
+            padding-left: 8px;
+        }
+        ul {
+            margin: 0 0 0 18px;
+            padding: 0;
+        }
+        p, li {
+            color: #333;
+            font-size: 1em;
+        }
+        .dato {
+            margin-bottom: 2px;
+        }
+    /*... existing code...*/
